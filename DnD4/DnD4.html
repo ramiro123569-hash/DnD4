@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dungeons and Dragons</title>
+  <link rel="stylesheet" href="stilosDnD4.css">
+
+  <!-- jQuery CDN -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+  <style>
+    /* Ocultar secciones al inicio */
+    .seccion { display: none; }
+  </style>
+</head>
+
+<body>
+  <header class="top-header">
+    <h1 class="logo">Dungeons and Dragons</h1>
+    <nav class="main-nav">
+      <a href="#" onclick="mostrar('cronicas')">Crónicas</a>
+      <a href="#" onclick="mostrar('bestiario')">Bestiario</a>
+      <a href="#" onclick="mostrar('razas')">Razas</a>
+      <a href="#" onclick="mostrar('clases')">Clases</a>
+    </nav>
+  </header>
+
+  <div class="contenedor">
+    <aside class="barralateral">
+
+      <div class="perfil">
+        <img src="LogoDND.png" height="80" width="80">
+        <h2>El Grimorio del Aventurero</h2>
+        <p>Noticias, leyendas y secretos del multiverso de <strong>Dungeons and Dragons</strong></p>
+      </div>
+
+      <!-- Bestiario -->
+      <div class="barralateral-post" href="#" onclick="mostrar('bestiario')">
+        <img src="Bestiario.jpg">
+        <h3>Bestiario</h3>
+        <p>Haz clic arriba para visitar</p>
+      </div>
+
+      <!-- Razas -->
+      <div class="barralateral-post" onclick="mostrar('razas')">
+        <img src="Razas.jpg">
+        <h3>Razas</h3>
+        <p>Todo sobre cada especie</p>
+      </div>
+
+      <!-- Clases -->
+      <div class="barralateral-post" onclick="mostrar('clases')">
+        <img src="clases.jpg">
+        <h3>Clases</h3>
+        <p>Guías para aventureros</p>
+      </div>
+
+      <!-- Calculadora de Daño -->
+      <div class="barralateral-post" onclick="mostrar('calculadora')" style="cursor:pointer;color:#f9d67a;">
+        <img src="golpe.jpg">
+        <h3>Calculadora de Daño</h3>
+        <p> Abrir Calculadora </p>
+      </div>
+    </aside>
+
+    <!-- CRÓNICAS (Se muestra al inicio) -->
+    <main class="contenido">
+      <section id="cronicas" class="seccion" style="display:block;">
+        <article class="post">
+          <header>
+            <h2>Crónicas de la Isla</h2>
+            <p class="subtitulo">Relatos de héroes, dragones y reinos olvidados</p>
+            <div class="postfinal">
+              <p>Noviembre 8, 2025</p>
+              <p>Por Néstor Ramiro, Pedro Alejando y Angel Fernando</p>
+            </div>
+          </header>
+          <img src="MapaIslas.jpg" alt="imagen principal">
+          <p>
+            En los extremos más remotos del mar existe una isla dividida en cuatro vastas regiones: 
+            La Dinastia, Ambrosia, Lemnos y Argos, territorios donde la magia y la invención coexisten como 
+            dos pulsos de un mismo corazón.
+          </p>
+          <br>
+          <p>
+            En un inicio, la isla no pertenecía a ningún pueblo ni reino; estaba dominada por 
+            ancestrales seres mágicos que custodiaban cada rincón. Estos guardianes primigenios 
+            eran tan antiguos como la tierra misma, y su presencia moldeaba los climas, los vientos 
+            y las criaturas que habitaban los bosques y las montañas.
+            Los aventureros que osaban desafiar los límites de la isla descubrían que, 
+            mientras más se adentraban hacia su centro, los peligros crecían de manera proporcional 
+            a las maravillas que hallaban. Bosques vivientes que susurraban nombres prohibidos, 
+            ríos capaces de retroceder en el tiempo, ruinas de civilizaciones olvidadas y bestias 
+            forjadas de pura magia aguardaban a todo aquel que se atreviera a cruzar sus dominios.
+            Con el paso de los siglos, cada región desarrolló su propio equilibrio:
+            <br>
+            <br>
+            La Dinastia, al norte, es un territorio salvaje cubierto por densos pinares y montañas doradas 
+            donde la magia fluye como un río indomable. Allí se entrenan hechiceros, guardianes rúnicos 
+            y exploradores capaces de sentir a los espíritus de la tierra.
+            <br>
+            <br>
+            Ambrosia, al Sureste, es un bastión de inventores y visionarios. Sus ciudades están repletas de 
+            ingenios mecánicos, artefactos propulsados por energía arcana y torres tan altas que rozan la 
+            niebla perpetua.
+            <br>
+            <br>
+            Lemnos, al sur, es un refugio costero próspero, conocido por sus aldeas, los bosques fértiles 
+            y por ser el punto de encuentro entre comerciantes, artesanos y aventureros que llegan desde 
+            tierras lejanas.
+            <br>
+            <br>
+            Argos al Noreste, una region cubierta de nieve, y grandes montañas nevadas, un lugar hostil por sus condiciones ambientales
+            y su fuerte aficion a su Diosa
+            <br>
+            Sin embargo, todas las historias, caminos y rutas terminan apuntando hacia un mismo destino:
+            el corazón de la isla, un lugar prohibido para muchos y sagrado para otros.
+            Cuenta la leyenda que, en ese centro oculto bajo capas de magia antigua, yace un Gran Guardián,
+            una entidad cuya existencia se remonta al nacimiento mismo del mundo. Él custodia un objeto arcano 
+            de origen desconocido: un artefacto capaz de conceder deseos. Pero no se trata de un regalo… sino de una prueba.
+            Los pocos que han visto su resplandor hablan de un poder tan vasto que puede reconstruir un 
+            reino o destruirlo en un instante. Para alcanzarlo, uno debe atravesar los dominios de los antiguos, 
+            enfrentar sus juicios y demostrar que el corazón del aventurero es tan firme como su voluntad.
+          </p>
+        </article>
+      </section>
+
+      <!-- BESTIARIO -->
+      <section id="bestiario" class="seccion">
+        <h1>Bestiario</h1>
+        <p>Catálogo de criaturas del mundo.</p>
+
+        <!-- Mimic interactivo usando usando el ejemplo que vimos en clase de la imgen cambiante DOM -->
+        <h2>Mimic</h2>
+        <img id="mimic" src="Cofre.jpg" width="300" style="cursor:pointer;">
+        <p>Haz clic en el mimic para ver su forma real.</p>
+        <p>
+          Descripción: Criatura capaz de imitar cualquier objeto inanimado, usualmente cofres, puertas o muebles. Es pegajoso, astuto y oportunista.
+          Forma de atacar: Se adhiere a la víctima con su superficie viscosa y muerde con una poderosa mandíbula oculta.
+          Dónde suele estar: Mazmorras, ruinas antiguas, cámaras del tesoro y lugares donde los aventureros bajarían la guardia.
+        </p>
+
+        <script>
+          let estado = 0;
+          function cambiarMimic(){
+            const img = document.getElementById("mimic");
+            if(estado === 0){
+              img.src = "Mimic.jpg";
+              estado = 1;
+            } else {
+              img.src = "Cofre.jpg";
+              estado = 0;
+            }
+          }
+          document.addEventListener("DOMContentLoaded", () => {
+            document.getElementById("mimic").onclick = cambiarMimic;
+          });
+        </script>
+
+      <!-- Lich -->
+        <h2>Lich</h2>
+        <img id="Lich" src="LichA.jpg" width="300" style="cursor:pointer;">
+        <p>Haz clic en la imagen para que se quite la mascara.</p>
+        <p>
+          Descripción: Hechicero no-muerto que alcanzó la inmortalidad mediante una filacteria donde guarda su alma. Inteligente, cruel y calculador. <br>
+          Forma de atacar: <br> Conjuros poderosos: necromancia, parálisis, desintegración, control mental y ejércitos de muertos vivientes. <br>
+          Dónde suele estar: Bibliotecas arcanas, fortalezas abandonadas, criptas antiguas o torres mágicas. 
+        </p>
+
+        <script>
+          let estados = 0;
+          function cambiarLich(){
+            const img = document.getElementById("Lich");
+            if(estados === 0){
+              img.src = "LichB.jpg";
+              estados = 1;
+            } else {
+              img.src = "LichA.jpg";
+              estados = 0;
+            }
+          }
+          document.addEventListener("DOMContentLoaded", () => {
+            document.getElementById("Lich").onclick = cambiarLich;
+          });
+        </script>
+
+        <!-- Death Knight -->
+        <h2>Death Knight</h2>
+        <img id="Caballero" src="Caballero de la merte.jpg" width="300">
+        <p>
+          Descripción: Antiguo paladín corrompido que regresó como un guerrero no-muerto. Conserva su habilidad marcial y magia oscura. <br>
+          Forma de atacar: Espada pesada envuelta en energía necrotizante, hechizos de guerra, invocaciones infernales y auras de muerte. <br>
+          Dónde suele estar: Campos de batalla olvidados, fortalezas derruidas, templos profanados. 
+        </p>
+
+        <!-- Gelatinous Cube -->
+        <h2>Gelatinous Cube</h2>
+        <img id="Gelatin" src="Gelatina.jpg" width="300">
+        <p>
+          Descripción: Masa cúbica semitransparente, silenciosa y corrosiva. Se desplaza por pasillos limpiando todo a su paso. <br>
+          Forma de atacar: Engulle a sus víctimas; su cuerpo las paraliza y disuelve lentamente con ácido interno. <br>
+          Dónde suele estar: Mazmorras con pasillos rectos, alcantarillas, cámaras subterráneas, zonas húmedas o abandonadas.
+        </p>
+
+        <!-- Golem -->
+        <h2>Golem</h2>
+        <img id="Golem" src="Golem.jpg" width="300">
+        <p>
+          Descripción: Ser artificial construido con piedra, hierro, arcilla o materiales mágicos. Obedece órdenes sin conciencia propia. <br>
+          Forma de atacar: Golpes devastadores, embestidas, fuerza bruta; algunos tipos tienen habilidades elementales según el material. <br>
+          Dónde suele estar: Templos protegidos, laboratorios arcanos, tumbas reales, cámaras del tesoro o como guardianes de magos.
+        </p>
+
+        <!-- Mind Flayer -->
+        <h2>Mind Flayer</h2>
+        <img id="Calamardo" src="mentes.jpg" width="300">
+        <p>
+         Descripción: Humanoide con cabeza tentaculada que se alimenta de cerebros. Altamente inteligente y psíquico. <br>
+         Forma de atacar: Rayo psíquico, control mental, extracción de cerebro con sus tentáculos, manipulación mental colectiva. <br>
+         Dónde suele estar: Subterraneos profundos (Underdark), colonias ocultas, ruinas con actividad psíquica.
+        </p>
+
+        <!-- Súcubo/Inccubo -->
+        <h2>Súcubo/Inccubo</h2>
+        <img id="Súcubo" src="Succubo.jpg" width="300">
+        <p>
+         Descripción: Demonios seductores que adoptan formas atractivas para manipular a mortales. Carismáticos y peligrosos. <br>
+         Forma de atacar: Encantamiento, dominación emocional, drenaje vital a través de besos o contacto íntimo; pueden cambiar de forma. <br>
+         Dónde suele estar: Ciudades densamente pobladas, cortes corruptas, templos prohibidos o actuando como espías en la superficie.
+        </p>
+</section>
+
+
+      <!-- RAZAS -->
+      <section id="razas" class="seccion">
+        <h2>Razas Jugables</h2>
+
+        <!--Dracónido-->
+        <h2>Dracónido</h2>
+        <img id="Dracónido" src="Dracónido.png" width="300">
+        <p>
+          Descripción: Seres humanoides con linaje dragón, valoran el honor y lealtad al clan. Poseen un ataque de aliento basado en su tipo de dragón ancestral. <br>
+          Atributos: +2 Fuerza, +1 Carisma. Resistencia al tipo de daño de su linaje dracónico. <br>
+          Debilidad: Ataque de aliento con uso limitado y tirada de salvación contra daño de Constitución.
+        </p>
+
+        <!--Elfo-->
+        <h2>Elfo</h2>
+        <img id="Elfo" src="Elfo.png" width="300">
+        <p>
+          Descripción: Raza longeva, ágil y con una fuerte conexión con la naturaleza y la magia. Son elegantes y tienen sentidos agudos. <br>
+          Atributos: +2 Destreza, subrazas con variaciones (altos elfos, elfos silvanos). <br>
+          Debilidad: Generalmente resistencia menos a daño físico, pueden ser físicamente frágiles.
+        </p>
+
+        <!--Enano-->
+        <h2>Enano</h2>
+        <img id="Enano" src="Enano.png" width="300">
+        <p>
+         Descripción: Raza robusta y resistente que vive en montañas y minas, fuerte lealtad al clan y tradición. <br>
+         Atributos: +2 Constitución, +2 Sabiduría o Fuerza según subraza. Resistencia a veneno. <br>
+         Debilidad: Menor velocidad por su tamaño y cuerpo robusto.
+        </p>
+        
+        <!--Gnomo-->
+        <h2>Gnomo</h2>
+        <img id="Gnomo" src="Gnomo.png" width="300">
+        <p>
+         Descripción: Pequeños, inteligentes y con afinidad por la magia y la invención. <br>
+         Atributos: +2 Inteligencia, subrazas con destreza o sabiduría adicionales.  <br>
+         Debilidad: Físicamente frágiles por su tamaño pequeño.
+        </p>
+
+        <!--Humano-->
+        <h2>Humano</h2>
+        <img id="Humano" src="Humano.jpg" width="300">
+        <p>
+         Descripción: Versátiles y adaptables, sin habilidades especiales, pero con gran capacidad de aprendizaje. <br>
+         Atributos: +1 a todas las características. <br>
+         Debilidad: No tienen resistencias particulares ni habilidades raciales fuertes, compensado por versatilidad.
+        </p>
+
+        <!--Mediano-->
+        <h2>Mediano</h2>
+        <img id="Mediano" src="Mediano.png" width="300">
+        <p>
+         Descripción: Pequeños, discretos, con suerte natural y agilidad. <br>
+         Atributos: +2 Destreza. Subrazas pueden obtener bonificaciones en carisma o constitución. <br>
+         Debilidad: Baja fuerza y tamaño pequeño limitan el combate cuerpo a cuerpo.
+        </p>
+
+        <!--Semi elfo-->
+        <h2>Semi-Elfo</h2>
+        <img src="medio-e.png" width="300">
+        <p>
+         Descripción: Mezcla de humano y elfo, combinan cualidades de ambos con carisma natural. <br>
+         Atributos: +2 Carisma, +1 a dos otras características a elección. <br>
+         Debilidad: A veces reciben rechazo de ambas razas, con un sentido de no pertenencia social. 
+        </p>
+
+        <!--Semi orco-->
+        <h2>Semi-Orco</h2>
+        <img src="Semi-orco.jpg" width="300">
+        <p>
+         Descripción: Mezcla de humano y orco, fuertes y feroces, con rasgos intimidantes. <br>
+         Atributos: +2 Fuerza, +1 Constitución. <br>
+         Debilidad: Estigma social por su sangre orca, posible hostilidad.
+        </p>
+
+        <!--Tiefling-->
+        <h2>Tiefling</h2>
+        <img src="Tiefling.jpg" width="300">
+        <p>
+         Descripción: Descendientes con linaje infernal, con aspecto demoníaco y poderes mágicos. <br>
+         Atributos: +2 Carisma, +1 Inteligencia. <br>
+         Debilidad: Desconfianza social y aspectos físicos que generan miedo o rechazo.
+        </p>
+        </section>
+
+      <!-- CLASES -->
+      <section id="clases" class="seccion">
+        <h2>Clases Jugables</h2>
+        
+        <!--Barbaro-->
+        <h2>Barbaro</h2>
+        <img src="Clasebarbaro.jpg" width="300">
+        <p>Descripción:<br>
+          Para algunos, su rabia brota de la comunión con espíritus de animales salvajes. 
+          Otros recurren a su hirviente reserva de ira. Para los bárbaros, 
+          la furia es un poder que no sólo les proporciona un frenesí ciego en la batalla, 
+          sino también extraordinarios reflejos, resistencia y proezas de fuerza.</p>
+          <br>
+
+          <!--Bardo-->
+          <h2>Bardo</h2>
+          <img src="Clasebardo.jpg" width="300">
+          <p>Descripción: <br>
+            Ya sea un erudito, un poeta o un canalla, 
+            un bardo teje su magia a través de sus palabras y su música para inspirar a los aliados, desmoralizar a los enemigos, 
+            manipular mentes, crear ilusiones e incluso sanar heridas.</p>
+            <br>
+
+            <!--Brujo-->
+            <h2>Brujo</h2>
+            <img src="Clasebrujo.jpg" width="300">
+            <p>Descripción:<br>
+              Los brujos son buscadores del conocimiento que se encuentra escondido en el multiverso. 
+              A través de pactos hechos con seres poderosos de poder sobrenatural, 
+              los brujos desatan efectos mágicos tanto sutiles como espectaculares y 
+              recolectan secretos arcanos para potenciar su propio poder.</p>
+              <br>
+
+            <!--Clerigo-->
+              <h2>Clerigo</h2>
+              <img src="Claseclerigo.jpg" width="300">
+              <p>Descripción: <br>
+                Los clérigos son intermediarios entre el mundo mortal y los distantes planos divinos. 
+                Tan diferentes entre ellos como los dioses a los que sirven, los clérigos se esfuerzan por personificar las obras de sus deidades. 
+                No son sacerdotes ordinarios, un clérigo se encuentra imbuido de magia divina.</p>
+                <br>
+
+              <!--Druida-->
+                <h2>Druida</h2>
+                <img src="Clasedruida.jpg" width="300">
+                <p>Descripción:<br>
+                  Invocando a las fuerzas elementales o emulando a las criaturas del mundo animal, 
+                  los druidas son la personificación de la resistencia, astucia y furia de la naturaleza. 
+                  Dicen no tener un dominio sobre la naturaleza. 
+                  En lugar de eso, se ven como una extensión de la voluntad indomable de la misma.</p>
+                  <br>
+
+                <!--Explorador-->
+                  <h2>Explorador</h2>
+                  <img src="Claseranger.jpg" width="300">
+                  <p>Descripción: <br>
+                  Lejos del bullicio de las ciudades y pueblos, 
+                  más allá de las defensas que mantienen a las granjas más lejanas protegidas de los terrores de la naturaleza, 
+                  en medio de tupidos bosques sin caminos y a través de enormes y vacías llanuras, 
+                  los exploradores mantienen su interminable guardia.</p>
+                  <br>
+
+                <!--Guerrero-->
+                  <h2>Guerrero</h2>
+                  <img src="Claseguerrero.jpg" width="300">
+                  <p>Descripción: <br>
+                  Todos los guerreros comparten un dominio magistral de las armas y armaduras, 
+                  y un exhaustivo conocimiento de las habilidades del combate. Además, 
+                  están muy relacionados con la muerte, tanto repartiéndola como mirándola fijamente, desafiantes.</p>
+                  <br>
+
+                <!--Hechicero-->
+                <h2>Hechicero</h2>
+                <img src="Clasehechicero.jpg" width="300">
+                <p>Descripción:<br>
+                  Los hechiceros tienen una magia innata, 
+                  conferida por una línea de sangre exótica, una influencia de otro mundo o la exposición a fuerzas cósmicas desconocidas. 
+                  Uno no puede estudiar hechicería como quien estudia un lenguaje. Nadie elige la hechicería, el poder elige al hechicero.</p>
+                  <br>
+
+                <!--Mago-->
+                <h2>Mago</h2>
+                <img src="Clasemago.jpg" width="300">
+                <p>Descripción: <br>
+                  Los magos son los practicantes supremos de la magia, 
+                  definidos y unidos como una clase por los hechizos que conjuran. 
+                  A partir de la sutil onda de la magia que impregna el cosmos, los magos lanzan explosivos hechizos de fuego, 
+                  arcos voltaicos, sutiles engaños y brutales formas de control mental.
+                </p>
+                  <br>
+
+                <!--Monje-->
+                <h2>Monje</h2>
+                <img src="Clasemonje.jpg" width="300">
+                <p>Descripción: <br>
+                  Los monjes están unidos por su habilidad para utilizar mágicamente la energía que corre por sus cuerpos. 
+                  Ya sea canalizada en una impactante demostración de proeza marcial o en el sutil enfoque en la habilidad defensiva y la velocidad,
+                  esta energía impulsa todo lo que el monje hace.
+                </p>
+                  <br>
+
+                <!--Paladin-->
+                <h2>Paladin</h2>
+                <img src="Clasepaladin.jpg" width="300">
+                <p>Descripción: <br>
+                  Sean cuales sean sus orígenes y sus misiones, 
+                  los paladines están unidos por sus juramentos para luchar en contra de las fuerzas del mal. 
+                  El juramento de un paladín es un lazo muy poderoso. 
+                  Es una fuente de poder que convierte a un devoto guerrero en un campeón bendecido.
+                </p>
+                  <br>
+
+                <!--Picaro-->
+                <h2>Picaro</h2>
+                <img src="Clasepicaro.jpg" width="300">
+                <p>Descripción: <br>
+                  Los pícaros confían sus habilidades, el sigilo y las vulnerabilidades de sus oponentes para lograr sacar ventaja. 
+                  Tienen un don para encontrar la solución a cualquier problema, demostrando un ingenio y versatilidad, 
+                  que es la piedra angular de cualquier buen grupo de aventureros.
+                </p>
+                  <br>
+          </section>
+
+      <!-- AVENTURAS -->
+      <section id="aventuras" class="seccion">
+        <h2>Aventuras</h2>
+        <p>Explora módulos, misiones y campañas recomendadas.</p>
+      </section>
+
+      <!-- CALCULADORA DE DAÑO -->
+      <section id="calculadora" class="seccion">
+        <h2>Calculadora de Daño</h2>
+
+        Clase:
+        <select id="clase">
+          <option value="guerrero">Guerrero (d12)</option>
+          <option value="mago">Mago (d8)</option>
+          <option value="picaro">Pícaro (d10)</option>
+        </select><br><br>
+
+        Fuerza: <input type="number" id="fuerza" value="5"><br>
+        Destreza: <input type="number" id="destreza" value="5"><br><br>
+
+        <button id="btnDmg">Calcular Daño</button>
+        <p>
+          Esta es la calculadora de daño en ella escogeras la clase que juegas y sus puntos en deztresa y fuerza para calcular tu daño sumado a un dado de las diferentescaras segun tu clase y el numero aleatorio que te saldra a añadira al resultado.
+        </p>
+        <p id="resultadoDMG"></p>
+
+        <script>
+          function calcularDmg(){
+            let clase = document.getElementById("clase").value;
+            let str = Number(document.getElementById("fuerza").value);
+            let dex = Number(document.getElementById("destreza").value);
+
+            let dado = 0;
+
+            if(clase === "guerrero") dado = Math.floor(Math.random()*12)+1;
+            if(clase === "mago") dado = Math.floor(Math.random()*8)+1;
+            if(clase === "picaro") dado = Math.floor(Math.random()*10)+1;
+
+            let total = str + dex + dado;
+
+            document.getElementById("resultadoDMG").innerHTML = 
+              "Daño total: " + total + " (dado: " + dado + ")";
+          }
+
+          $("#btnDmg").click(calcularDmg);
+        </script>
+      </section>
+
+    </main>
+  </div>
+
+  <footer>
+    <div class="piepagina">
+      <p>&copy; 2025 Donjons and Dragons. Todos los derechos reservados.</p>
+      <p>Contacto: ramiro123456@gmail.com | +52 632 328 6162</p>
+      <p>Contacto: Fernando123569@gmail.com | +52 632 106 6414</p>
+      <p>Contacto: Pedro123569@gmail.com | +52 632 112 9195</p>
+    </div>
+    <div class="logoredessociales">
+    <div class="icono">
+      <img src="https://imgs.search.brave.com/E9Kg1YLnv1vrDei71Zz5jxdAAQAwk1RBYm2TAbV71OA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/d29ybGR2ZWN0b3Js/b2dvLmNvbS9sb2dv/cy9pbnN0YWdyYW0t/MjAxNi01LnN2Zw" alt="Instagram">
+      <p>@Néstor</p>
+      <p>@Pedro</p>
+      <p>@Fernando</p>
+    </div>
+    <div class="icono">
+      <img src="https://imgs.search.brave.com/eQ7_VyYAdWs08qgZP6FMffZl5TfKLQprX3aRJwLHsWA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvY29tbW9ucy85/LzkxLzAzNi1mYWNl/Ym9vay5wbmc" alt="Facebook"> 
+      <p>@Néstor</p>
+      <p>@Pedro</p>
+      <p>@Fernando</p>
+    </div>
+    <div class="icono">
+      <img src="https://imgs.search.brave.com/mm-hPdGqieeJmtzX92vizsQekbTeHtmB7735QC3RLjY/rs:fit:500:0:0:0/g:ce/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvY29tbW9ucy90/aHVtYi82LzZiL1do/YXRzQXBwLnN2Zy8y/NTBweC1XaGF0c0Fw/cC5zdmcucG5n" alt="WhatsApp">
+      <p>@Néstor</p>
+      <p>@Pedro</p>
+      <p>@Fernando</p>
+    </div>
+  </div>
+  </footer>
+
+  <!-- SCRIPT DE CONTROL DE NAVEGACIÓN -->
+  <script>
+    function mostrar(id){
+      let secciones = document.getElementsByClassName("seccion");
+      for(let s of secciones){ s.style.display = "none"; }
+      document.getElementById(id).style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
